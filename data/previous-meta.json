@@ -2,11 +2,11 @@
   "identity_version": 1,
   "parser_version": 2,
   "rate_unit": "percentage_points",
-  "updated": "2026-12-21",
-  "source_updated": "2026-12-21T12:01:12.386Z",
+  "updated": "2026-12-22",
+  "source_updated": "2026-12-22T11:06:08.570Z",
   "freshness_basis": "source",
   "patch": "2.2.38",
-  "fetched_at": "2026-12-22T04:03:10.780466+00:00",
+  "fetched_at": "2026-12-23T03:30:15.247228+00:00",
   "provider": "MLBBDex public API",
   "provider_url": "https://mlbbdex.com/api-doc",
   "source": {
@@ -19,114 +19,114 @@
     {
       "key": "aamon",
       "name": "Aamon",
-      "wr": 48.34,
-      "ban": 2.02,
+      "wr": 48.43,
+      "ban": 2.06,
       "pick": 0.7
     },
     {
       "key": "akai",
       "name": "Akai",
-      "wr": 50.06,
-      "ban": 0.6,
+      "wr": 50.1,
+      "ban": 0.61,
       "pick": 0.27
     },
     {
       "key": "aldous",
       "name": "Aldous",
-      "wr": 52.65,
-      "ban": 0.86,
+      "wr": 52.7,
+      "ban": 0.85,
       "pick": 0.59
     },
     {
       "key": "alice",
       "name": "Alice",
-      "wr": 50.8,
-      "ban": 12.03,
-      "pick": 0.78
+      "wr": 50.78,
+      "ban": 12.06,
+      "pick": 0.77
     },
     {
       "key": "alpha",
       "name": "Alpha",
-      "wr": 46.71,
-      "ban": 0.49,
+      "wr": 46.82,
+      "ban": 0.48,
       "pick": 1.07
     },
     {
       "key": "alucard",
       "name": "Alucard",
-      "wr": 49.63,
+      "wr": 49.57,
       "ban": 0.22,
       "pick": 0.42
     },
     {
       "key": "angela",
       "name": "Angela",
-      "wr": 50.4,
-      "ban": 10.86,
-      "pick": 1.81
+      "wr": 50.24,
+      "ban": 11.22,
+      "pick": 1.83
     },
     {
       "key": "argus",
       "name": "Argus",
-      "wr": 57.19,
-      "ban": 2.02,
+      "wr": 57.23,
+      "ban": 2.07,
       "pick": 0.65
     },
     {
       "key": "arlott",
       "name": "Arlott",
-      "wr": 49.02,
-      "ban": 0.83,
-      "pick": 0.55
+      "wr": 48.81,
+      "ban": 0.8,
+      "pick": 0.52
     },
     {
       "key": "atlas",
       "name": "Atlas",
-      "wr": 51.18,
-      "ban": 3.19,
-      "pick": 0.64
+      "wr": 51.07,
+      "ban": 3.25,
+      "pick": 0.63
     },
     {
       "key": "aulus",
       "name": "Aulus",
-      "wr": 53.45,
-      "ban": 2.02,
+      "wr": 53.39,
+      "ban": 2.12,
       "pick": 0.36
     },
     {
       "key": "aurora",
       "name": "Aurora",
-      "wr": 48.32,
-      "ban": 0.32,
-      "pick": 0.71
+      "wr": 48.41,
+      "ban": 0.33,
+      "pick": 0.73
     },
     {
       "key": "badang",
       "name": "Badang",
       "wr": 50.08,
-      "ban": 2.99,
-      "pick": 1.27
+      "ban": 3.11,
+      "pick": 1.26
     },
     {
       "key": "balmond",
       "name": "Balmond",
-      "wr": 43.84,
+      "wr": 43.99,
       "ban": 0.3,
       "pick": 0.52
     },
     {
       "key": "bane",
       "name": "Bane",
-      "wr": 53.08,
+      "wr": 52.94,
       "ban": 0.25,
-      "pick": 0.34
+      "pick": 0.35
     },
     {
       "key": "barats",
       "name": "Barats",
-      "wr": 50.6,
-      "ban": 0.61,
-      "pick": 0.32
+      "wr": 50.46,
+      "ban": 0.64,
+      "pick": 0.33
     },
     {
       "key": "baxia",
@@ -138,191 +138,191 @@
     {
       "key": "beatrix",
       "name": "Beatrix",
-      "wr": 50.7,
-      "ban": 0.42,
-      "pick": 0.64
+      "wr": 50.59,
+      "ban": 0.45,
+      "pick": 0.65
     },
     {
       "key": "belerick",
       "name": "Belerick",
-      "wr": 52.09,
-      "ban": 42.9,
-      "pick": 1.71
+      "wr": 52.07,
+      "ban": 44.17,
+      "pick": 1.69
     },
     {
       "key": "benedetta",
       "name": "Benedetta",
-      "wr": 52.42,
-      "ban": 0.43,
-      "pick": 0.48
+      "wr": 52.25,
+      "ban": 0.45,
+      "pick": 0.47
     },
     {
       "key": "brody",
       "name": "Brody",
-      "wr": 50.87,
-      "ban": 0.74,
-      "pick": 0.69
+      "wr": 50.8,
+      "ban": 0.77,
+      "pick": 0.7
     },
     {
       "key": "bruno",
       "name": "Bruno",
-      "wr": 56.17,
-      "ban": 1.7,
-      "pick": 0.94
+      "wr": 55.98,
+      "ban": 1.78,
+      "pick": 0.92
     },
     {
       "key": "carmilla",
       "name": "Carmilla",
-      "wr": 53.4,
-      "ban": 15.62,
-      "pick": 1.28
+      "wr": 53.28,
+      "ban": 16.35,
+      "pick": 1.27
     },
     {
       "key": "cecilion",
       "name": "Cecilion",
-      "wr": 49.76,
+      "wr": 49.74,
       "ban": 0.11,
       "pick": 0.54
     },
     {
       "key": "change",
       "name": "Chang'e",
-      "wr": 47.44,
+      "wr": 47.54,
       "ban": 0.19,
       "pick": 0.53
     },
     {
       "key": "chip",
       "name": "Chip",
-      "wr": 47.52,
-      "ban": 0.22,
+      "wr": 47.73,
+      "ban": 0.23,
       "pick": 0.04
     },
     {
       "key": "chou",
       "name": "Chou",
-      "wr": 45.19,
-      "ban": 3.18,
-      "pick": 1.09
+      "wr": 45.08,
+      "ban": 2.85,
+      "pick": 1.05
     },
     {
       "key": "cici",
       "name": "Cici",
-      "wr": 48.29,
-      "ban": 0.74,
+      "wr": 48.19,
+      "ban": 0.76,
       "pick": 0.43
     },
     {
       "key": "claude",
       "name": "Claude",
-      "wr": 49.07,
+      "wr": 49.09,
       "ban": 0.17,
-      "pick": 0.68
+      "pick": 0.66
     },
     {
       "key": "clint",
       "name": "Clint",
-      "wr": 50.75,
-      "ban": 0.45,
-      "pick": 0.66
+      "wr": 50.7,
+      "ban": 0.47,
+      "pick": 0.69
     },
     {
       "key": "cyclops",
       "name": "Cyclops",
       "wr": 51.64,
-      "ban": 0.32,
+      "ban": 0.31,
       "pick": 0.63
     },
     {
       "key": "diggie",
       "name": "Diggie",
-      "wr": 55.99,
-      "ban": 4.07,
-      "pick": 0.19
+      "wr": 56.12,
+      "ban": 4.45,
+      "pick": 0.2
     },
     {
       "key": "dori",
       "name": "Dori",
-      "wr": 47.32,
-      "ban": 32.13,
-      "pick": 0.99
+      "wr": 47.82,
+      "ban": 31.99,
+      "pick": 0.94
     },
     {
       "key": "dyrroth",
       "name": "Dyrroth",
-      "wr": 46.82,
-      "ban": 1.1,
-      "pick": 1.4
+      "wr": 46.84,
+      "ban": 1.13,
+      "pick": 1.41
     },
     {
       "key": "edith",
       "name": "Edith",
-      "wr": 53.85,
-      "ban": 0.17,
+      "wr": 53.89,
+      "ban": 0.16,
       "pick": 0.27
     },
     {
       "key": "esmeralda",
       "name": "Esmeralda",
-      "wr": 48.27,
-      "ban": 2.06,
-      "pick": 0.83
+      "wr": 48.32,
+      "ban": 2.16,
+      "pick": 0.82
     },
     {
       "key": "estes",
       "name": "Estes",
-      "wr": 51.52,
-      "ban": 39.41,
+      "wr": 51.75,
+      "ban": 40.39,
       "pick": 0.62
     },
     {
       "key": "eudora",
       "name": "Eudora",
-      "wr": 49.83,
-      "ban": 23.38,
+      "wr": 49.94,
+      "ban": 23.86,
       "pick": 1.73
     },
     {
       "key": "fanny",
       "name": "Fanny",
-      "wr": 44.26,
-      "ban": 1.85,
+      "wr": 44.13,
+      "ban": 1.83,
       "pick": 0.6
     },
     {
       "key": "faramis",
       "name": "Faramis",
-      "wr": 50.07,
+      "wr": 49.4,
       "ban": 0.23,
       "pick": 0.07
     },
     {
       "key": "floryn",
       "name": "Floryn",
-      "wr": 56.54,
-      "ban": 12.33,
-      "pick": 1.02
+      "wr": 56.36,
+      "ban": 13.15,
+      "pick": 1.04
     },
     {
       "key": "franco",
       "name": "Franco",
-      "wr": 43.32,
-      "ban": 3.23,
-      "pick": 1.16
+      "wr": 43.35,
+      "ban": 3.07,
+      "pick": 1.15
     },
     {
       "key": "fredrinn",
       "name": "Fredrinn",
-      "wr": 52.07,
-      "ban": 1.39,
-      "pick": 0.49
+      "wr": 51.85,
+      "ban": 1.37,
+      "pick": 0.48
     },
     {
       "key": "freya",
       "name": "Freya",
-      "wr": 49.39,
-      "ban": 10.1,
-      "pick": 0.95
+      "wr": 49.33,
+      "ban": 10.06,
+      "pick": 0.92
     },
     {
       "key": "gatotkaca",
@@ -334,625 +334,625 @@
     {
       "key": "gloo",
       "name": "Gloo",
-      "wr": 51.89,
-      "ban": 20.34,
+      "wr": 51.97,
+      "ban": 20.42,
       "pick": 0.58
     },
     {
       "key": "gord",
       "name": "Gord",
-      "wr": 51.64,
-      "ban": 0.34,
+      "wr": 51.81,
+      "ban": 0.35,
       "pick": 0.5
     },
     {
       "key": "granger",
       "name": "Granger",
-      "wr": 43.82,
-      "ban": 1.58,
+      "wr": 43.81,
+      "ban": 1.67,
       "pick": 1.41
     },
     {
       "key": "grock",
       "name": "Grock",
-      "wr": 46.41,
-      "ban": 0.47,
+      "wr": 46.57,
+      "ban": 0.49,
       "pick": 0.32
     },
     {
       "key": "guinevere",
       "name": "Guinevere",
       "wr": 53.69,
-      "ban": 3.58,
-      "pick": 1.29
+      "ban": 3.88,
+      "pick": 1.3
     },
     {
       "key": "gusion",
       "name": "Gusion",
       "wr": 48.6,
-      "ban": 2.35,
-      "pick": 1.19
+      "ban": 2.44,
+      "pick": 1.18
     },
     {
       "key": "hanabi",
       "name": "Hanabi",
-      "wr": 51.5,
-      "ban": 2.66,
-      "pick": 2.34
+      "wr": 51.57,
+      "ban": 2.64,
+      "pick": 2.35
     },
     {
       "key": "hanzo",
       "name": "Hanzo",
-      "wr": 49.41,
-      "ban": 2.49,
+      "wr": 49.47,
+      "ban": 2.57,
       "pick": 0.32
     },
     {
       "key": "harith",
       "name": "Harith",
-      "wr": 49.87,
+      "wr": 49.74,
       "ban": 0.05,
       "pick": 0.15
     },
     {
       "key": "harley",
       "name": "Harley",
-      "wr": 46.9,
-      "ban": 1.68,
-      "pick": 0.74
+      "wr": 46.97,
+      "ban": 1.69,
+      "pick": 0.75
     },
     {
       "key": "hayabusa",
       "name": "Hayabusa",
-      "wr": 48.3,
+      "wr": 48.29,
       "ban": 1.11,
       "pick": 0.72
     },
     {
       "key": "helcurt",
       "name": "Helcurt",
-      "wr": 46.51,
-      "ban": 3.3,
+      "wr": 46.59,
+      "ban": 3.35,
       "pick": 0.65
     },
     {
       "key": "hilda",
       "name": "Hilda",
-      "wr": 49.47,
-      "ban": 10.01,
+      "wr": 49.59,
+      "ban": 9.99,
       "pick": 0.56
     },
     {
       "key": "hirara",
       "name": "Hirara",
-      "wr": 52.93,
-      "ban": 57.67,
-      "pick": 0.79
+      "wr": 52.83,
+      "ban": 59.08,
+      "pick": 0.78
     },
     {
       "key": "hylos",
       "name": "Hylos",
-      "wr": 49.18,
+      "wr": 49.05,
       "ban": 0.15,
       "pick": 0.23
     },
     {
       "key": "irithel",
       "name": "Irithel",
-      "wr": 52.91,
+      "wr": 52.79,
       "ban": 0.21,
       "pick": 0.42
     },
     {
       "key": "ixia",
       "name": "Ixia",
-      "wr": 49.18,
-      "ban": 0.61,
+      "wr": 49.35,
+      "ban": 0.64,
       "pick": 0.81
     },
     {
       "key": "jawhead",
       "name": "Jawhead",
-      "wr": 49.52,
-      "ban": 0.48,
-      "pick": 0.46
+      "wr": 49.51,
+      "ban": 0.5,
+      "pick": 0.47
     },
     {
       "key": "johnson",
       "name": "Johnson",
-      "wr": 48.63,
-      "ban": 1.48,
-      "pick": 0.76
+      "wr": 48.72,
+      "ban": 1.53,
+      "pick": 0.77
     },
     {
       "key": "joy",
       "name": "Joy",
-      "wr": 51.35,
-      "ban": 1.0,
-      "pick": 0.3
+      "wr": 51.32,
+      "ban": 0.99,
+      "pick": 0.29
     },
     {
       "key": "julian",
       "name": "Julian",
-      "wr": 48.72,
+      "wr": 48.54,
       "ban": 0.53,
-      "pick": 0.61
+      "pick": 0.6
     },
     {
       "key": "kadita",
       "name": "Kadita",
-      "wr": 51.35,
-      "ban": 1.37,
+      "wr": 51.18,
+      "ban": 1.42,
       "pick": 0.74
     },
     {
       "key": "kagura",
       "name": "Kagura",
-      "wr": 51.87,
-      "ban": 0.76,
+      "wr": 51.94,
+      "ban": 0.82,
       "pick": 0.67
     },
     {
       "key": "kaja",
       "name": "Kaja",
-      "wr": 50.68,
-      "ban": 9.29,
+      "wr": 50.63,
+      "ban": 9.88,
       "pick": 0.59
     },
     {
       "key": "kalea",
       "name": "Kalea",
-      "wr": 51.46,
-      "ban": 6.25,
-      "pick": 0.56
+      "wr": 51.36,
+      "ban": 6.46,
+      "pick": 0.55
     },
     {
       "key": "karina",
       "name": "Karina",
-      "wr": 48.39,
-      "ban": 8.34,
-      "pick": 0.98
+      "wr": 48.36,
+      "ban": 9.05,
+      "pick": 1.0
     },
     {
       "key": "karrie",
       "name": "Karrie",
-      "wr": 49.18,
-      "ban": 0.76,
+      "wr": 49.2,
+      "ban": 0.78,
       "pick": 0.57
     },
     {
       "key": "khaleed",
       "name": "Khaleed",
-      "wr": 50.99,
+      "wr": 51.14,
       "ban": 0.1,
       "pick": 0.11
     },
     {
       "key": "khufra",
       "name": "Khufra",
-      "wr": 56.37,
-      "ban": 3.05,
-      "pick": 0.48
+      "wr": 56.52,
+      "ban": 3.42,
+      "pick": 0.49
     },
     {
       "key": "kimmy",
       "name": "Kimmy",
-      "wr": 47.95,
+      "wr": 47.79,
       "ban": 0.35,
-      "pick": 0.63
+      "pick": 0.62
     },
     {
       "key": "lancelot",
       "name": "Lancelot",
-      "wr": 47.38,
-      "ban": 1.74,
-      "pick": 1.0
+      "wr": 47.14,
+      "ban": 1.66,
+      "pick": 0.95
     },
     {
       "key": "lapulapu",
       "name": "Lapu-Lapu",
-      "wr": 51.18,
+      "wr": 50.96,
       "ban": 0.43,
       "pick": 0.53
     },
     {
       "key": "layla",
       "name": "Layla",
-      "wr": 48.01,
-      "ban": 0.91,
-      "pick": 1.22
+      "wr": 48.16,
+      "ban": 0.92,
+      "pick": 1.23
     },
     {
       "key": "leomord",
       "name": "Leomord",
-      "wr": 50.49,
+      "wr": 50.38,
       "ban": 0.39,
       "pick": 0.21
     },
     {
       "key": "lesley",
       "name": "Lesley",
-      "wr": 48.29,
-      "ban": 7.6,
-      "pick": 2.1
+      "wr": 48.42,
+      "ban": 8.02,
+      "pick": 2.14
     },
     {
       "key": "ling",
       "name": "Ling",
-      "wr": 54.0,
-      "ban": 0.57,
+      "wr": 53.93,
+      "ban": 0.59,
       "pick": 0.65
     },
     {
       "key": "lolita",
       "name": "Lolita",
-      "wr": 55.99,
-      "ban": 0.14,
+      "wr": 56.0,
+      "ban": 0.15,
       "pick": 0.07
     },
     {
       "key": "lukas",
       "name": "Lukas",
-      "wr": 52.54,
-      "ban": 14.3,
-      "pick": 0.86
+      "wr": 52.39,
+      "ban": 14.79,
+      "pick": 0.85
     },
     {
       "key": "lunox",
       "name": "Lunox",
-      "wr": 52.22,
-      "ban": 1.43,
-      "pick": 0.67
+      "wr": 52.04,
+      "ban": 1.49,
+      "pick": 0.68
     },
     {
       "key": "luoyi",
       "name": "Luo Yi",
-      "wr": 47.03,
+      "wr": 46.94,
       "ban": 0.05,
       "pick": 0.13
     },
     {
       "key": "lylia",
       "name": "Lylia",
-      "wr": 48.93,
-      "ban": 0.29,
-      "pick": 0.51
+      "wr": 48.82,
+      "ban": 0.3,
+      "pick": 0.52
     },
     {
       "key": "marcel",
       "name": "Marcel",
-      "wr": 59.36,
-      "ban": 36.23,
-      "pick": 0.31
+      "wr": 59.43,
+      "ban": 37.58,
+      "pick": 0.3
     },
     {
       "key": "martis",
       "name": "Martis",
-      "wr": 46.46,
-      "ban": 0.34,
-      "pick": 0.53
+      "wr": 46.54,
+      "ban": 0.35,
+      "pick": 0.54
     },
     {
       "key": "masha",
       "name": "Masha",
-      "wr": 54.67,
-      "ban": 7.38,
-      "pick": 0.22
+      "wr": 54.53,
+      "ban": 7.08,
+      "pick": 0.24
     },
     {
       "key": "mathilda",
       "name": "Mathilda",
-      "wr": 47.65,
-      "ban": 0.81,
+      "wr": 47.76,
+      "ban": 0.83,
       "pick": 0.22
     },
     {
       "key": "melissa",
       "name": "Melissa",
-      "wr": 53.81,
+      "wr": 53.82,
       "ban": 0.9,
       "pick": 0.6
     },
     {
       "key": "minotaur",
       "name": "Minotaur",
-      "wr": 55.43,
-      "ban": 6.14,
-      "pick": 0.86
+      "wr": 55.51,
+      "ban": 6.35,
+      "pick": 0.87
     },
     {
       "key": "minsitthar",
       "name": "Minsitthar",
-      "wr": 53.54,
-      "ban": 2.79,
+      "wr": 53.55,
+      "ban": 2.8,
       "pick": 0.62
     },
     {
       "key": "miya",
       "name": "Miya",
-      "wr": 48.38,
-      "ban": 2.3,
-      "pick": 2.06
+      "wr": 48.44,
+      "ban": 2.26,
+      "pick": 2.07
     },
     {
       "key": "moskov",
       "name": "Moskov",
-      "wr": 50.73,
+      "wr": 50.63,
       "ban": 0.21,
       "pick": 0.81
     },
     {
       "key": "nana",
       "name": "Nana",
-      "wr": 46.43,
-      "ban": 2.21,
-      "pick": 1.41
+      "wr": 46.35,
+      "ban": 2.13,
+      "pick": 1.4
     },
     {
       "key": "natalia",
       "name": "Natalia",
-      "wr": 50.23,
-      "ban": 1.7,
+      "wr": 50.4,
+      "ban": 1.74,
       "pick": 0.32
     },
     {
       "key": "natan",
       "name": "Natan",
-      "wr": 53.85,
-      "ban": 0.57,
-      "pick": 0.68
+      "wr": 53.61,
+      "ban": 0.54,
+      "pick": 0.65
     },
     {
       "key": "nolan",
       "name": "Nolan",
-      "wr": 47.21,
-      "ban": 24.66,
-      "pick": 1.48
+      "wr": 47.15,
+      "ban": 24.74,
+      "pick": 1.45
     },
     {
       "key": "novaria",
       "name": "Novaria",
-      "wr": 49.46,
-      "ban": 1.97,
-      "pick": 1.15
+      "wr": 49.5,
+      "ban": 2.02,
+      "pick": 1.17
     },
     {
       "key": "obsidia",
       "name": "Obsidia",
-      "wr": 51.34,
-      "ban": 38.65,
-      "pick": 2.02
+      "wr": 51.32,
+      "ban": 38.86,
+      "pick": 1.97
     },
     {
       "key": "odette",
       "name": "Odette",
-      "wr": 48.61,
+      "wr": 48.57,
       "ban": 0.18,
-      "pick": 0.51
+      "pick": 0.52
     },
     {
       "key": "paquito",
       "name": "Paquito",
-      "wr": 50.56,
-      "ban": 4.46,
-      "pick": 0.99
+      "wr": 50.65,
+      "ban": 4.71,
+      "pick": 1.01
     },
     {
       "key": "pharsa",
       "name": "Pharsa",
-      "wr": 46.63,
+      "wr": 46.48,
       "ban": 0.11,
       "pick": 0.26
     },
     {
       "key": "phoveus",
       "name": "Phoveus",
-      "wr": 50.73,
-      "ban": 1.13,
-      "pick": 0.34
+      "wr": 50.84,
+      "ban": 1.11,
+      "pick": 0.33
     },
     {
       "key": "popolandkupa",
       "name": "Popol and Kupa",
-      "wr": 53.31,
-      "ban": 0.4,
+      "wr": 53.42,
+      "ban": 0.39,
       "pick": 0.37
     },
     {
       "key": "rafaela",
       "name": "Rafaela",
-      "wr": 55.37,
-      "ban": 4.03,
-      "pick": 0.62
+      "wr": 55.41,
+      "ban": 4.23,
+      "pick": 0.64
     },
     {
       "key": "roger",
       "name": "Roger",
-      "wr": 50.02,
+      "wr": 49.92,
       "ban": 0.06,
       "pick": 0.2
     },
     {
       "key": "ruby",
       "name": "Ruby",
-      "wr": 50.97,
-      "ban": 0.52,
-      "pick": 0.46
+      "wr": 50.74,
+      "ban": 0.51,
+      "pick": 0.45
     },
     {
       "key": "saber",
       "name": "Saber",
-      "wr": 49.74,
-      "ban": 26.28,
-      "pick": 1.2
+      "wr": 49.89,
+      "ban": 27.25,
+      "pick": 1.22
     },
     {
       "key": "selena",
       "name": "Selena",
-      "wr": 50.21,
-      "ban": 1.63,
+      "wr": 49.97,
+      "ban": 1.67,
       "pick": 1.03
     },
     {
       "key": "silvanna",
       "name": "Silvanna",
-      "wr": 51.98,
-      "ban": 1.33,
-      "pick": 0.85
+      "wr": 52.2,
+      "ban": 1.38,
+      "pick": 0.89
     },
     {
       "key": "sora",
       "name": "Sora",
-      "wr": 50.17,
-      "ban": 4.11,
-      "pick": 0.77
+      "wr": 50.12,
+      "ban": 4.21,
+      "pick": 0.76
     },
     {
       "key": "sun",
       "name": "Sun",
       "wr": 52.01,
-      "ban": 39.75,
-      "pick": 1.65
+      "ban": 40.38,
+      "pick": 1.63
     },
     {
       "key": "suyou",
       "name": "Suyou",
-      "wr": 51.5,
-      "ban": 3.0,
-      "pick": 1.5
+      "wr": 51.54,
+      "ban": 3.26,
+      "pick": 1.51
     },
     {
       "key": "terizla",
       "name": "Terizla",
-      "wr": 51.4,
+      "wr": 51.2,
       "ban": 0.2,
-      "pick": 0.37
+      "pick": 0.36
     },
     {
       "key": "thamuz",
       "name": "Thamuz",
-      "wr": 48.07,
+      "wr": 48.02,
       "ban": 1.82,
-      "pick": 0.95
+      "pick": 0.94
     },
     {
       "key": "tigreal",
       "name": "Tigreal",
-      "wr": 44.27,
-      "ban": 5.15,
-      "pick": 1.97
+      "wr": 44.22,
+      "ban": 5.12,
+      "pick": 1.95
     },
     {
       "key": "uranus",
       "name": "Uranus",
-      "wr": 51.61,
-      "ban": 0.44,
-      "pick": 0.35
+      "wr": 51.45,
+      "ban": 0.47,
+      "pick": 0.39
     },
     {
       "key": "vale",
       "name": "Vale",
-      "wr": 49.5,
+      "wr": 49.47,
       "ban": 0.13,
       "pick": 0.44
     },
     {
       "key": "valentina",
       "name": "Valentina",
-      "wr": 44.94,
+      "wr": 44.62,
       "ban": 0.09,
       "pick": 0.18
     },
     {
       "key": "valir",
       "name": "Valir",
-      "wr": 53.27,
-      "ban": 4.3,
-      "pick": 1.19
+      "wr": 53.32,
+      "ban": 4.37,
+      "pick": 1.17
     },
     {
       "key": "vexana",
       "name": "Vexana",
-      "wr": 48.71,
+      "wr": 48.58,
       "ban": 0.62,
       "pick": 1.2
     },
     {
       "key": "wanwan",
       "name": "Wanwan",
-      "wr": 50.21,
-      "ban": 0.67,
-      "pick": 0.35
+      "wr": 50.12,
+      "ban": 0.64,
+      "pick": 0.33
     },
     {
       "key": "xavier",
       "name": "Xavier",
-      "wr": 53.49,
-      "ban": 2.21,
-      "pick": 1.89
+      "wr": 53.47,
+      "ban": 2.42,
+      "pick": 1.91
     },
     {
       "key": "xborg",
       "name": "X.Borg",
-      "wr": 50.4,
-      "ban": 1.26,
+      "wr": 50.44,
+      "ban": 1.31,
       "pick": 0.51
     },
     {
       "key": "yin",
       "name": "Yin",
       "wr": 48.2,
-      "ban": 1.54,
-      "pick": 0.67
+      "ban": 1.6,
+      "pick": 0.69
     },
     {
       "key": "yisunshin",
       "name": "Yi Sun-shin",
-      "wr": 50.87,
-      "ban": 1.75,
-      "pick": 1.13
+      "wr": 50.71,
+      "ban": 1.8,
+      "pick": 1.12
     },
     {
       "key": "yuzhong",
       "name": "Yu Zhong",
-      "wr": 50.07,
-      "ban": 1.11,
-      "pick": 0.78
+      "wr": 49.94,
+      "ban": 1.1,
+      "pick": 0.77
     },
     {
       "key": "yve",
       "name": "Yve",
-      "wr": 52.41,
+      "wr": 52.6,
       "ban": 0.03,
       "pick": 0.04
     },
     {
       "key": "zetian",
       "name": "Zetian",
-      "wr": 51.4,
-      "ban": 2.4,
-      "pick": 1.41
+      "wr": 51.26,
+      "ban": 2.52,
+      "pick": 1.44
     },
     {
       "key": "zhask",
       "name": "Zhask",
-      "wr": 51.76,
-      "ban": 0.27,
+      "wr": 51.91,
+      "ban": 0.28,
       "pick": 0.3
     },
     {
       "key": "zhuxin",
       "name": "Zhuxin",
-      "wr": 50.74,
-      "ban": 0.23,
+      "wr": 50.6,
+      "ban": 0.22,
       "pick": 0.15
     },
     {
       "key": "zilong",
       "name": "Zilong",
-      "wr": 46.26,
-      "ban": 1.32,
-      "pick": 1.53
+      "wr": 46.66,
+      "ban": 1.36,
+      "pick": 1.56
     }
   ]
 }
